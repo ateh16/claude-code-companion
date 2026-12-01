@@ -317,3 +317,5 @@
 2026-11-30 12:23:28 ET | INFO    | No crossover. Short MA stays above long MA. No trade.
 2026-11-30 23:08:25 ET | INFO    | === Run start: AAPL 20/50-day crossover, 1 share(s) ===
 2026-11-30 23:08:25 ET | INFO    | Outside the run window (23:08 ET). Nothing to do.
+2026-11-30 23:54:23 ET | INFO    | === Run start: AAPL 20/50-day crossover, 1 share(s) ===
+2026-11-30 23:54:23 ET | INFO    | Outside the run window (23:54 ET). Nothing to do.
