@@ -583,3 +583,11 @@
 2026-12-02 10:17:37 ET | INFO    | TARGET: SPY 0.0%, QQQ 0.0%, EFA 40.0%, IEF 0.0% | cash 60%
 2026-12-02 10:17:37 ET | INFO    | Account equity $93,121.08 | ensemble budget $93,121.08 | holding: EFA $37,438
 2026-12-02 10:17:37 ET | INFO    | Account already matches the target. No trades.
+2026-12-03 11:00:26 ET | INFO    | === Ensemble run start ===
+2026-12-03 11:00:26 ET | INFO    | Account: PAPER
+2026-12-03 11:00:26 ET | INFO    | Prices through 2026-12-02 (6126 days of history)
+2026-12-03 11:00:26 ET | INFO    | Vote p1_trend     weight 60% -> cash
+2026-12-03 11:00:26 ET | INFO    | Vote p2_momentum  weight 40% -> EFA 100%
+2026-12-03 11:00:26 ET | INFO    | TARGET: SPY 0.0%, QQQ 0.0%, EFA 40.0%, IEF 0.0% | cash 60%
+2026-12-03 11:00:26 ET | INFO    | Account equity $93,091.68 | ensemble budget $93,091.68 | holding: EFA $37,409
+2026-12-03 11:00:26 ET | INFO    | Account already matches the target. No trades.
