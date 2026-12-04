@@ -353,3 +353,7 @@
 2026-12-03 14:54:42 ET | INFO    | Account: PAPER
 2026-12-03 14:54:43 ET | INFO    | Data through 2026-12-02 | close 350.95 | 20-day MA 351.14 (was 350.17) | 50-day MA 344.12 (was 343.89)
 2026-12-03 14:54:43 ET | INFO    | No crossover. Short MA stays above long MA. No trade.
+2026-12-04 12:23:37 ET | INFO    | === Run start: AAPL 20/50-day crossover, 1 share(s) ===
+2026-12-04 12:23:37 ET | INFO    | Account: PAPER
+2026-12-04 12:23:37 ET | INFO    | Data through 2026-12-03 | close 346.85 | 20-day MA 351.02 (was 351.14) | 50-day MA 344.32 (was 344.12)
+2026-12-04 12:23:37 ET | INFO    | No crossover. Short MA stays above long MA. No trade.
