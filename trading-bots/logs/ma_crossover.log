@@ -411,3 +411,5 @@
 2026-12-11 12:23:23 ET | INFO    | Account: PAPER
 2026-12-12 01:43:58 ET | INFO    | === Run start: AAPL 20/50-day crossover, 1 share(s) ===
 2026-12-12 01:43:58 ET | INFO    | Outside the run window (01:43 ET). Nothing to do.
+2026-12-12 02:11:27 ET | INFO    | === Run start: AAPL 20/50-day crossover, 1 share(s) ===
+2026-12-12 02:11:27 ET | INFO    | Outside the run window (02:11 ET). Nothing to do.
